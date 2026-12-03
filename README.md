@@ -40,8 +40,8 @@ With only 36 data points, a complex model would overfit. I used two simple, expl
 ## Results
 
 - **1448H forecast total: 33,986,117 visitors**, a growth of **+14.6%** over 1447H.
-- Most crowded months: **<fill from notebook section 5.2>**
-- Least crowded months: **<fill from notebook section 5.1>**
+- Most crowded months: **Ramadan, Rajab, Shawwal**
+- Least crowded months: **Dhul-Qadah, Dhul-Hijjah, Muharram**
 - Full month-by-month forecast and crowd levels: see the notebook and `quba_results_1448.xlsx`.
 
 ---
