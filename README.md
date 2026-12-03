@@ -8,7 +8,7 @@ Forecasting monthly visitors to Quba Mosque (Madinah) for every month of Hijri y
 
 It also classifies each month as **Low / Medium / High** crowd level, so visitors and operators can plan around it.
 
-**Live interface:** `https://<your-username>.github.io/quba-mosque-forecast/` (see "Interactive interface" below)
+**Live interface:** `https://eng-wjood.github.io/quba-mosque-forecast/` (see "Interactive interface" below)
 
 ---
 
@@ -104,4 +104,4 @@ quba-mosque-forecast/
 
 ## Author
 
-**[Your Name]** · [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+**Eng Wjood** · [Email](mailto:dev.wjood@gmail.com)
